@@ -1,12 +1,12 @@
-import"../portal-Dxqvaj1b.js";import{m as e}from"../mountDocs-r_PaW6nZ.js";e({site:{id:"devdash",name:"DevDash",description:"Entorno de desarrollo integrado para terminales basado en tmux y fzf",category:"Herramientas",icon:"activity",version:"1.0.0",versions:["1.0.0"],latestPath:"devdash/",repositoryUrl:"https://github.com/DavidGomez-coder/devdash",language:"es",defaultPage:"overview",sections:[{title:"Introduccion",pages:[{id:"overview",title:"Descripcion general",description:"Que es DevDash y que problemas resuelve."}]},{title:"Uso",pages:[{id:"installation",title:"Instalacion",description:"Requisitos, instalacion y desinstalacion."},{id:"quick-start",title:"Inicio rapido",description:"Arranque, navegacion e interfaz principal."},{id:"monitor",title:"Monitor operativo",description:"Docker, Git, puertos, Kubernetes y comandos."}]},{title:"Configuracion",pages:[{id:"configuration",title:"Personalizacion",description:"Temas, layout, sesiones, teclas y comandos."},{id:"architecture",title:"Arquitectura",description:"Scripts, libreria compartida y estado persistente."}]},{title:"Mantenimiento",pages:[{id:"development",title:"Desarrollo y pruebas",description:"Entorno aislado, convenciones y ampliaciones."},{id:"troubleshooting",title:"Solucion de problemas",description:"Errores frecuentes y comprobaciones."}]}],quickLinks:[{id:"installation",description:"Instalar y actualizar DevDash"},{id:"quick-start",description:"Conocer la interfaz"},{id:"configuration",description:"Personalizar el dashboard"}],announcement:null},markdown:{overview:`## Que es DevDash
+import"./portal-Dxqvaj1b.js";import{m as e}from"./mountDocs-r_PaW6nZ.js";e({site:{id:"devdash",name:"DevDash",description:"Entorno de desarrollo integrado para terminales basado en tmux y fzf",category:"Herramientas",icon:"activity",version:"1.0.0",versions:["1.0.0"],latestPath:"devdash/",repositoryUrl:"https://github.com/DavidGomez-coder/devdash",language:"es",defaultPage:"overview",sections:[{title:"Introduccion",pages:[{id:"overview",title:"Descripcion general",description:"Que es DevDash y que problemas resuelve."}]},{title:"Uso",pages:[{id:"installation",title:"Instalacion",description:"Requisitos, instalacion y desinstalacion."},{id:"quick-start",title:"Inicio rapido",description:"Arranque, navegacion e interfaz principal."},{id:"monitor",title:"Monitor operativo",description:"Docker, Git, puertos, Kubernetes y comandos."}]},{title:"Configuracion",pages:[{id:"configuration",title:"Personalizacion",description:"Temas, layout, sesiones, teclas y comandos."},{id:"architecture",title:"Arquitectura",description:"Scripts, libreria compartida y estado persistente."}]},{title:"Mantenimiento",pages:[{id:"development",title:"Desarrollo y pruebas",description:"Entorno aislado, convenciones y ampliaciones."},{id:"troubleshooting",title:"Solucion de problemas",description:"Errores frecuentes y comprobaciones."}]}],quickLinks:[{id:"installation",description:"Instalar y actualizar DevDash"},{id:"quick-start",description:"Conocer la interfaz"},{id:"configuration",description:"Personalizar el dashboard"}],announcement:null},markdown:{overview:`## Que es DevDash
 
 DevDash es un entorno de desarrollo integrado para terminales basado en tmux, fzf y Bash. Reune en una sola ventana la navegacion de archivos, el visor de contenido, una shell interactiva y herramientas de operacion del proyecto.
 
 ![DevDash con datos de ejemplo](./assets/dashboard.png)
 
-## Capacidades principales
+## Features
 
-| Area            | Capacidad                                                             |
+| Area            |                                                              |
 | --------------- | --------------------------------------------------------------------- |
 | Archivos        | Arbol del proyecto sincronizado con el directorio de la shell         |
 | Visor           | Contenido seleccionado, resaltado de sintaxis y desplazamiento        |
@@ -228,7 +228,7 @@ Consulta puertos TCP en escucha y el proceso propietario.
 | \`e\`     | Abrir shell y logs   |
 | \`x\`     | Finalizar el proceso |
 
-La resolucion del propietario depende de \`ss\`; sin ella, DevDash puede seguir mostrando los puertos disponibles.
+La resolucion del propietario depende de \`ss\`, por lo que sin ella sin ella, DevDash puede seguir mostrando los puertos disponibles.
 
 ## Kubernetes
 
@@ -398,10 +398,10 @@ devdash-config --apply
 | Los cambios no aparecen           | Finaliza \`tmux -L devdash kill-server\` y abre DevDash de nuevo      |
 | Un ajuste no se aplica            | Ejecuta \`devdash-config --apply\`                                    |
 | El valor del fichero no es valido | Ejecuta \`devdash-config --check\`; los valores invalidos se ignoran  |
-| Una tecla no responde             | Comprueba duplicados y el escritorio; verifica \`Alt\` y \`Ctrl+Space\` |
+| Una tecla no responde             | Comprueba duplicados y el escritorio, verifica \`Alt\` y \`Ctrl+Space\` |
 | El arbol no sigue el directorio   | Comprueba que \`~/.zshrc\` carga \`devdash.zsh\` y usa zsh              |
 | Los colores son incorrectos       | Comprueba truecolor y el perfil DevDash de Tilix                    |
-| btop aparece recortado            | Aumenta \`layout.system_width\`; necesita unas 80 columnas            |
+| btop aparece recortado            | Aumenta \`layout.system_width\`, necesita unas 80 columnas            |
 | El monitor no se actualiza        | Pulsa \`r\` o vuelve a aplicar la configuracion                       |
 | \`Ctrl+Alt+T\` abre otra terminal   | Configura el atajo personalizado en GNOME y evita conflictos        |
 | El estado parece corrupto         | Elimina \`~/.local/state/devdash/\` y vuelve a abrir                  |
@@ -448,4 +448,4 @@ Elimina tambien configuracion, estado y perfil de Tilix:
 - **Puertos:** \`ss\` mejora la resolucion del proceso propietario.
 - **btop:** debe ofrecer al menos 80 columnas.
 - **Tilix:** opcional si se usa \`devdash-tmux\` directamente.
-`},portalPath:"../../",projectLinks:[{id:"devdash",name:"DevDash",description:"Entorno de desarrollo integrado para terminales basado en tmux y fzf",category:"Herramientas",icon:"activity",version:"1.0.0",versions:["1.0.0"],latestPath:"devdash/",repositoryUrl:"https://github.com/DavidGomez-coder/devdash"},{id:"electrolab",name:"ElectroLab (WIP)",description:"Simulación de circuitos electrónicos y análisis de nodos",category:"Ingeniería",icon:"activity",version:"0.1.0",versions:["0.1.0"],latestPath:"electrolab/"},{id:"secure-api",name:"Secure API",description:"Generación atomatica de APIs CRUD sobre bases de datos relacionales.",category:"Backend",icon:"shield",version:"0.1.0",versions:["0.1.0"],latestPath:"secure-api/",repositoryUrl:"https://github.com/DavidGomez-coder/secure-api"}]});
+`},portalPath:"../",projectLinks:[{id:"devdash",name:"DevDash",description:"Entorno de desarrollo integrado para terminales basado en tmux y fzf",category:"Herramientas",icon:"activity",version:"1.0.0",versions:["1.0.0"],latestPath:"devdash/",repositoryUrl:"https://github.com/DavidGomez-coder/devdash"},{id:"electrolab",name:"ElectroLab (WIP)",description:"Simulación de circuitos electrónicos y análisis de nodos",category:"Ingeniería",icon:"activity",version:"0.1.0",versions:["0.1.0"],latestPath:"electrolab/"},{id:"secure-api",name:"Secure API",description:"Generación atomatica de APIs CRUD sobre bases de datos relacionales.",category:"Backend",icon:"shield",version:"0.1.0",versions:["0.1.0"],latestPath:"secure-api/",repositoryUrl:"https://github.com/DavidGomez-coder/secure-api"}]});
